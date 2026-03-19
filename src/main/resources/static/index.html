@@ -1,10 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+<link rel="stylesheet" href="../Css/Principal.css">
 <head>
     <meta charset="UTF-8">
-    <title>Prueba de html</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo - Principal</title>
 </head>
 <body>
-<h1>Hola Mundo</h1>
+
+<header class="login-header main-header">
+    <h1 class="title-red">Bolsa de Empleo</h1>
+
+    <div class="auth-buttons">
+        <a href="LoginUsuario.html" class="btn-head">Iniciar Usuario</a>
+        <a href="LoginEmpresa.html" class="btn-head">Crear Empresa</a>
+    </div>
+</header>
+
+<nav class="navbar-silver">
+    <a href="index.html">Principal</a>
+    <a href="consultas.html">Consultas trabajos</a>
+    <a href="solicitud.html">Enviar solicitud</a>
+    <a href="login-empresa.html">Agregar empresa</a>
+    <a href="login-usuario.html">Manejar Oferentes</a>
+</nav>
+
+<main class="content">
+    <p class="subtitle">Últimos 5 puestos públicos</p>
+
+    <div class="grid-container">
+
+        <div class="card">
+            <h3>SoftLab</h3>
+            <p class="job-title">Unity game developer</p>
+            <p class="price">€ 1.300,00</p>
+            <button class="btn-silver btn-detail">Ver detalle</button>
+        </div>
+
+        <div class="card">
+            <h3>SoftLab</h3>
+            <p class="job-title">Embedded software developer</p>
+            <p class="price">€ 1.500,00</p>
+            <button class="btn-silver btn-detail">Ver detalle</button>
+        </div>
+
+        <div class="card">
+            <h3>Web Soft</h3>
+            <p class="job-title">Full Stack Developer</p>
+            <p class="price">€ 2.000,00</p>
+            <button class="btn-silver btn-detail">Ver detalle</button>
+        </div>
+
+        <div class="card card-active">
+            <h3>Web Soft</h3>
+            <p class="job-title">Frontend Developer</p>
+            <p class="price">€ 1.200,00</p>
+            <button class="btn-detail active">Ver detalle</button>
+
+            <div class="floating-detail">
+                <p><strong>Frontend Developer</strong></p>
+                <ul>
+                    <li>Tecnologías Web (nivel 3)</li>
+                    <li>Testing / JUnit / Assertions (nivel 4)</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer-black">
+    Pie de la página
+</footer>
+
 </body>
 </html>
