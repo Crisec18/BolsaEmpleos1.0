@@ -5,12 +5,13 @@ body {
     /* Usamos el gris claro de fondo de los logins para consistencia */
     background-color: #e0e0e0;
 }
-
-/* --- HEADER UNIFICADO (Negro con iconos) --- */
+/*buscar fotos de fondo sin copy-------------------------------*/
+/* --- head (Negro con iconos) --- */
 .login-header, .main-header {
     background-color: #000;
     /* COMENTARIO: Asegúrate de tener esta imagen en la misma carpeta */
     background-image: url('tu-cabecera-iconos.png');
+
     background-size: contain;
     background-repeat: no-repeat;
     height: 120px;
@@ -80,7 +81,7 @@ body {
     font-weight: bold;
 }
 
-/* --- BOTONES UNIFICADOS (Estilo Silver JavaFX) --- */
+/* --- BOTONES UNIFICADOS --- */
 .btn-silver {
     background: linear-gradient(to bottom, #f9f9f9, #dcdcdc);
     border: 1px solid #999;
@@ -178,7 +179,7 @@ body {
 /* Header Estilo JavaFX */
 .login-header {
     background-color: #000;
-    background-image: url('tu-cabecera-iconos.png'); /* Pon tu imagen aquí */
+    background-image: url('tu-cabecera-iconos.png'); /*imagen aquí */
     background-size: contain;
     background-repeat: no-repeat;
     height: 120px;
@@ -262,3 +263,65 @@ body {
 .btn-silver:active {
     background: #ccc;
 }
+/*//////////////////////para el buscaPuestos/////////////////////////!**/
+/* Caja de búsqueda con borde suave */
+.search-box {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.search-box h3 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+/* Simulación de TreeView (Lista anidada) */
+.tree-container {
+    background-color: #f9f9f9;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.tree-list, .tree-list ul {
+    list-style-type: none; /* Quita los puntos de la lista */
+    padding-left: 20px;
+}
+
+.tree-list li {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Botones específicos de esta pantalla */
+.button-group-left {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-blue {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Tarjeta de resultado pequeño */
+.result-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 250px; /* Ancho similar al de tu imagen */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+}
+
+.company-name { color: #888; font-size: 12px; margin: 0; }
+.job-role { margin: 5px 0; font-size: 15px; }
+.salary { margin: 0; font-size: 14px; font-weight: bold; }

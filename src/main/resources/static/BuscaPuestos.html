@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<link rel="stylesheet" href="../Css/Principal.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Consultas de Empleo</title>
+
+</head>
+<body>
+
+<header class="login-header main-header">
+    <h1 class="title-red">Bolsa de Empleo</h1>
+    <div class="auth-buttons">
+        <a href="LoginUsuario.html" class="btn-head">Iniciar Usuario</a>
+        <a href="LoginEmpresa.html" class="btn-head">Crear Empresa</a>
+    </div>
+</header>
+
+<nav class="navbar-silver">
+    <a href="index.html">Principal</a>
+    <a href="BuscaPuestos.html">Consultas trabajos</a>
+    <a href="LoginUsuario.html">Enviar solicitud</a>
+    <a href="LoginEmpresa.html">Agregar empresa</a>
+    <a href="LoginUsuario.html">Manejar Oferentes</a>
+</nav>
+
+<main class="content">
+    <h1>Consultas de empleo</h1>
+    <hr>
+
+    <section class="search-box">
+        <h3>Buscar puestos por características</h3>
+
+        <div class="tree-container">
+            <ul class="tree-list">
+                <li>
+                    <input type="checkbox"> Motores
+                    <ul>
+                        <li><input type="checkbox"> MySql</li>
+                        <li><input type="checkbox"> Oracle</li>
+                    </ul>
+                </li>
+                <li><input type="checkbox"> Ciberseguridad</li>
+                <li>
+                    <input type="checkbox"> Lenguajes de programación
+                    <ul>
+                        <li><input type="checkbox"> C#</li>
+                        <li><input type="checkbox"> Java</li>
+                        <li><input type="checkbox"> Kotlin</li>
+                    </ul>
+                </li>
+                <li><input type="checkbox" checked> Tecnologías Web</li>
+            </ul>
+        </div>
+
+        <div class="button-group-left">
+            <button class="btn-blue">Buscar</button>
+            <button class="btn-silver">Limpiar</button>
+        </div>
+    </section>
+
+    <section class="results-section">
+        <h3>Resultados</h3>
+        <div class="result-card">
+            <p class="company-name">Web Soft</p>
+            <p class="job-role"><strong>Frontend Developer</strong></p>
+            <p class="salary">Salario: 1200.0</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer-black">Pie de la página</footer>
+
+</body>
+</html>
