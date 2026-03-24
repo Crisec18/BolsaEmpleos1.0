@@ -1,4 +1,4 @@
-package org.example.BolsaDeEmpleo.logic;
+package org.example.BolsaDeEmpleo.logic.empresa;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;

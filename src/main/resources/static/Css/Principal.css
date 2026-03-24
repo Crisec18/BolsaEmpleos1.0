@@ -5,11 +5,13 @@ body {
     /* Usamos el gris claro de fondo de los logins para consistencia */
     background-color: #e0e0e0;
 }
+
+
 /*buscar fotos de fondo sin copy-------------------------------*/
 /* --- head (Negro con iconos) --- */
 .login-header, .main-header {
     background-color: #000;
-    /* COMENTARIO: Asegúrate de tener esta imagen en la misma carpeta */
+    /* Asegúrate de tener esta imagen en la misma carpeta */
     background-image: url('tu-cabecera-iconos.png');
 
     background-size: contain;
@@ -98,9 +100,8 @@ body {
 
 /* --- ESTILOS ESPECÍFICOS DE LA PÁGINA PRINCIPAL --- */
 .content {
-    padding: 20px 30px;
+    flex: 1;
 }
-
 .subtitle {
     color: #666;
     font-size: 14px;
@@ -115,7 +116,7 @@ body {
     gap: 20px;
 }
 
-/* Tarjetas (VBox con fondo verdoso) */
+/* Tarjetas  */
 .card {
     background: #e9f5ed;
     border: 1px solid #c8e2d1;
@@ -176,7 +177,7 @@ body {
     background-color: #e0e0e0; /* Gris claro de fondo */
 }
 
-/* Header Estilo JavaFX */
+/* Header Estilo */
 .login-header {
     background-color: #000;
     background-image: url('tu-cabecera-iconos.png'); /*imagen aquí */

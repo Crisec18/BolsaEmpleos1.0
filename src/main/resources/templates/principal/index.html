@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo - Principal</title>
+    <link rel="stylesheet" href="/Css/Principal.css">
+</head>
+<body>
+
+<header class="login-header main-header">
+    <h1 class="title-red">Bolsa de Empleo</h1>
+
+    <div class="auth-buttons">
+        <a class="btn-head" href="/login/LoginUsuario.html">Iniciar Usuario</a>
+        <a class="btn-head" href="/crear-empresa">Crear Empresa</a>
+    </div>
+</header>
+
+<nav class="navbar-silver">
+    <a href="/">Principal</a>
+    <a href="/buscar-puestos">Consultas trabajos</a>
+    <a href="/login/LoginUsuario.html">Enviar solicitud</a>
+    <a href="/crear-empresa">Agregar empresa</a>
+    <a href="/login/LoginUsuario.html">Manejar Oferentes</a>
+</nav>
+
+<main class="content">
+    <p class="subtitle">Últimos puestos públicos</p>
+
+    <div class="grid-container">
+        <div class="card" th:each="puesto : ${puestos}">
+            <h3 th:text="${puesto.idEmpresa.nombre}">Nombre Empresa</h3>
+            <p class="job-title" th:text="${puesto.descripcionGeneral}">Título del Puesto</p>
+            <p class="price" th:text="${'€ ' + puesto.salarioOfrecido}">€ 0.00</p>
+
+            <a th:href="@{/puestos/detalle/{id}(id=${puesto.idPuesto})}"
+               class="btn-silver btn-detail">Ver detalle</a>
+        </div>
+
+        <div th:if="${#lists.isEmpty(puestos)}">
+            <p>No hay puestos vacantes en este momento.</p>
+        </div>
+    </div>
+</main>
+
+<footer class="footer-black">
+    Pie de la página
+</footer>
+
+</body>
+</html>

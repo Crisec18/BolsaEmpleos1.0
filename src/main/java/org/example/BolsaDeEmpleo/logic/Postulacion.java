@@ -3,6 +3,8 @@ package org.example.BolsaDeEmpleo.logic;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
+import org.example.BolsaDeEmpleo.logic.empresa.Puesto;
+import org.example.BolsaDeEmpleo.logic.oferente.Oferente;
 import org.hibernate.annotations.ColumnDefault;
 import org.hibernate.annotations.OnDelete;
 import org.hibernate.annotations.OnDeleteAction;

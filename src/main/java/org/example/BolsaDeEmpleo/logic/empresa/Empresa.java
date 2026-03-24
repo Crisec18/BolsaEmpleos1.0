@@ -1,8 +1,9 @@
-package org.example.BolsaDeEmpleo.logic;
+package org.example.BolsaDeEmpleo.logic.empresa;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
+import org.example.BolsaDeEmpleo.logic.oferente.Usuario;
 import org.hibernate.annotations.OnDelete;
 import org.hibernate.annotations.OnDeleteAction;
 

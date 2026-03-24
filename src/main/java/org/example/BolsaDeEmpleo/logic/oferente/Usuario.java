@@ -1,4 +1,4 @@
-package org.example.BolsaDeEmpleo.logic;
+package org.example.BolsaDeEmpleo.logic.oferente;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;

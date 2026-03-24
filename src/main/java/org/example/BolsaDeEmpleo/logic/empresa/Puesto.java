@@ -1,4 +1,4 @@
-package org.example.BolsaDeEmpleo.logic;
+package org.example.BolsaDeEmpleo.logic.empresa;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
@@ -15,7 +15,7 @@ public class Puesto {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "idPuesto", nullable = false)
-    private Integer id;
+    private Integer idPuesto;
 
     @NotNull
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
@@ -45,12 +45,12 @@ public class Puesto {
     @Column(name = "fechaRegistro")
     private Instant fechaRegistro;
 
-    public Integer getId() {
-        return id;
+    public Integer getIdPuesto() {
+        return idPuesto;
     }
 
-    public void setId(Integer id) {
-        this.id = id;
+    public void setIdPuesto(Integer idPuesto) {
+        this.idPuesto = idPuesto;
     }
 
     public Empresa getIdEmpresa() {

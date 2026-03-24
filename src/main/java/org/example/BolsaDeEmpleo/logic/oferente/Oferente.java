@@ -1,4 +1,4 @@
-package org.example.BolsaDeEmpleo.logic;
+package org.example.BolsaDeEmpleo.logic.oferente;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
