@@ -86,3 +86,10 @@ CREATE TABLE requisito_puesto (
     FOREIGN KEY (idPuesto) REFERENCES puesto(idPuesto) ON DELETE CASCADE,
     FOREIGN KEY (idCaracteristica) REFERENCES caracteristica(idCaracteristica) ON DELETE CASCADE
 );
+
+INSERT INTO usuario (correo, clave, estadoAprobacion)
+VALUES ('empresa@test.com', '123', true);
+
+-- Supongamos que ese id fue 1
+INSERT INTO empresa (idUsuario, nombre, localizacion, telefono, descripcion)
+VALUES (1, 'Empresa Test', 'CR', '8888-8888', 'Empresa de prueba');

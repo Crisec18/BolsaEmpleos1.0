@@ -2,6 +2,7 @@ package org.example.BolsaDeEmpleo.logic;
 import org.example.BolsaDeEmpleo.data.EmpresaRepository;
 import org.example.BolsaDeEmpleo.data.OferenteRepository;
 import org.example.BolsaDeEmpleo.data.PuestoRepository;
+import org.example.BolsaDeEmpleo.data.UsuarioRepository;
 import org.springframework.beans.factory.annotation.*;
 import org.example.BolsaDeEmpleo.logic.empresa.*;
 import org.example.BolsaDeEmpleo.logic.oferente.*;
@@ -66,7 +67,7 @@ public class Services {
 
     // ============ MÉTODOS PARA BUSCAR POR ID ============
     public Empresa buscarEmpresaPorId(Integer id) {
-        return empresaRepository.findById(id).orElse(null);
+            return empresaRepository.findById(id).orElse(null);
     }
 
     public Puesto buscarPuestoPorId(Integer id) {
@@ -96,6 +97,37 @@ public class Services {
             System.err.println("Error al eliminar puesto: " + e.getMessage());
             return false;
         }
+    }
+// ================= LOGIN =================
+
+    @Autowired
+    private UsuarioRepository usuarioRepository;
+
+    // Método principal de login
+    public Usuario login(String correo, String clave) {
+        Usuario usuario = usuarioRepository.findByCorreoAndClave(correo, clave);
+
+        if (usuario == null) {
+            throw new IllegalArgumentException("Credenciales incorrectas");
+        }
+
+        // IMPORTANTE: usar getEstadoAprobacion (no is...)
+        if (usuario.getEstadoAprobacion() == null || !usuario.getEstadoAprobacion()) {
+            throw new IllegalArgumentException("Usuario no aprobado");
+        }
+
+        return usuario;
+    }
+
+// ================= DETECTAR TIPO =================
+
+    // Como empresa y oferente usan el mismo idUsuario
+    public Empresa getEmpresaByUsuarioId(Integer id) {
+        return empresaRepository.findById(id).orElse(null);
+    }
+
+    public Oferente getOferenteByUsuarioId(Integer id) {
+        return oferenteRepository.findById(id).orElse(null);
     }
 
 }
